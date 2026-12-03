@@ -177,6 +177,17 @@ export const principles = [
   },
 ];
 
+/** A live website shown in a browser frame on a "websites" study page. */
+export type Site = {
+  name: string;
+  kind: string;
+  url: string;
+  /** One or two sentences, no more: the frames do the talking. */
+  line: string;
+  highlights: string[];
+  shots: { src: string; alt: string }[];
+};
+
 export type Study = {
   slug: string;
   index: string;
@@ -199,6 +210,8 @@ export type Study = {
   featured?: boolean;
   chapters: { kicker: string; title: string; body: string[] }[];
   outcomes: { value: string; label: string }[];
+  /** When set, the study page shows these sites in browser frames instead of the story + gallery. */
+  sites?: Site[];
 };
 
 const creativePieces = Array.from({ length: 32 }, (_, index) => {
@@ -310,50 +323,49 @@ function boards(folder: string, count: number, deck: string, alt: string) {
 
 const studyCatalog: Study[] = [
   {
-    slug: "cubical-dot",
+    slug: "website-design",
     index: "01",
-    name: "Cubical Dot",
+    name: "Portfolio websites",
     genre: "Website design",
     sector: "Website design",
     year: "2026",
-    markets: "Cubical Dot",
-    services: ["Website design", "Front-end development", "Motion"],
+    markets: "Personal brands",
+    services: ["Website design", "Front-end development", "Interaction design"],
     summary:
-      "Our own studio site: a cobalt field, one lime dot, and a single line that draws through every section as you scroll.",
-    headline: "One dot. One line.",
+      "Two portfolio websites for two very different designers, each built around a personality of its own and live on the web.",
+    headline: "Two sites. Two personalities.",
     composition: "split",
-    tone: "violet",
-    cover: "/cubical-dot/01.jpg",
-    gallery: [
-      { src: "/cubical-dot/01.jpg", alt: "Cubical Dot home page hero: Websites that convert", deck: "Website" },
-      { src: "/cubical-dot/02.jpg", alt: "Cubical Dot home page: the belief section and client logos", deck: "Website" },
-      { src: "/cubical-dot/03.jpg", alt: "Cubical Dot home page: selected works list", deck: "Website" },
-      { src: "/cubical-dot/04.jpg", alt: "Cubical Dot home page: the two founders", deck: "Website" },
-      { src: "/cubical-dot/05.jpg", alt: "Cubical Dot home page: four practices", deck: "Website" },
-      { src: "/cubical-dot/06.jpg", alt: "Cubical Dot home page: closing call to action", deck: "Website" },
-    ],
-    galleryNoun: "screens",
-    chapters: [
+    tone: "ink",
+    cover: "/websites/cover.jpg",
+    chapters: [],
+    outcomes: [],
+    sites: [
       {
-        kicker: "The brief",
-        title: "A studio site that had to prove the work before anyone read a word.",
-        body: [
-          "The website is the first piece of work a client sees from a design studio, so it had to carry the standard we promise: premium at first glance, clear about what we do, and quick to get in touch.",
+        name: "Mayank Soni",
+        kind: "Portfolio website",
+        url: "https://mayank-soniv2.vercel.app/",
+        line: "Bold type on a dark grid for a Prime Video visual designer, with a mini-game and a brief builder that turns three taps into an enquiry.",
+        highlights: ["Dark editorial grid", "Playable mini-game", "3-tap brief builder"],
+        shots: [
+          { src: "/websites/mayank-soni-01.jpg", alt: "Mayank Soni website: hero with name and work preview" },
+          { src: "/websites/mayank-soni-03.jpg", alt: "Mayank Soni website: selected work grid" },
+          { src: "/websites/mayank-soni-02.jpg", alt: "Mayank Soni website: experience timeline" },
+          { src: "/websites/mayank-soni-04.jpg", alt: "Mayank Soni website: design philosophy" },
         ],
       },
       {
-        kicker: "The move",
-        title: "Reduce the brand to a slab and a dot, then let the dot lead the way.",
-        body: [
-          "Four colours and the mark's two shapes used everywhere from the service icons to the cursor. A single line runs down the home page and lights each section's full stop as the visitor scrolls past it.",
-          "Designed and built in-house on Next.js, with motion written in GSAP and hosted on Vercel.",
+        name: "Disha Singh Arora",
+        kind: "Portfolio website",
+        url: "https://aroradishasingh-portfolio.vercel.app/",
+        line: "An illustrated cat you can play with opens a calm, editorial portfolio for a multidisciplinary designer from IIT Roorkee.",
+        highlights: ["Interactive illustrated hero", "Editorial serif type", "Case-study grid"],
+        shots: [
+          { src: "/websites/disha-singh-arora-01.jpg", alt: "Disha Singh Arora website: illustrated cat hero" },
+          { src: "/websites/disha-singh-arora-03.jpg", alt: "Disha Singh Arora website: selected works" },
+          { src: "/websites/disha-singh-arora-02.jpg", alt: "Disha Singh Arora website: about and software" },
+          { src: "/websites/disha-singh-arora-04.jpg", alt: "Disha Singh Arora website: more selected works" },
         ],
       },
-    ],
-    outcomes: [
-      { value: "4", label: "Colours in the palette" },
-      { value: "1", label: "Line through every section" },
-      { value: "2026", label: "Launched" },
     ],
   },
   {
@@ -735,7 +747,7 @@ const studyCatalog: Study[] = [
 ];
 
 const studyOrder = [
-  "cubical-dot",
+  "website-design",
   "mcdonalds",
   "trimble-modus",
   "magazine",

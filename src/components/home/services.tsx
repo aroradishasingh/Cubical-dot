@@ -64,8 +64,8 @@ const spans = ["lg:col-span-2 lg:row-span-2", "lg:col-span-2", "lg:col-span-1", 
 export function Services() {
   return (
     <section data-tone="paper" className="bg-paper text-ink" aria-labelledby="services-title">
-      <div className="shell relative z-[2] pb-28 md:pb-40">
-        <div className="border-t border-ink/15 pt-10">
+      <div className="shell relative z-[2] py-28 md:py-40">
+        <div>
           <div>
             <h2 id="services-title" className="text-[clamp(3rem,7vw,7.5rem)] leading-[0.88] font-extrabold tracking-[-0.04em]">
               Four <span className="serif-i">practices</span>

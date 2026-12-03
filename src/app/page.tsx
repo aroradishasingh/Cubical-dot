@@ -1,5 +1,4 @@
 import { DesignedFor } from "@/components/designed-for";
-import { Founders } from "@/components/founders";
 import { Close } from "@/components/home/close";
 import { Hero } from "@/components/home/hero";
 import { Intro } from "@/components/home/intro";
@@ -11,7 +10,8 @@ import { StoryLine } from "@/components/story-line";
 // One story; the lime dot draws a line through every section's stop.
 // `Process` (the method) and `JournalTease` (notes) are kept in
 // components/home but no longer shown here: the method is on /services and
-// the notes are on /blog, both visible and indexed there.
+// the notes are on /blog, both visible and indexed there. The founders
+// section lives on /about only.
 export default function HomePage() {
   return (
     <StoryLine>
@@ -19,7 +19,6 @@ export default function HomePage() {
       <Intro />
       <DesignedFor />
       <WorkStack />
-      <Founders />
       <Services />
       <Principles />
       <Close />
