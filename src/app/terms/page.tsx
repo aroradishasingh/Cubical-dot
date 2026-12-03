@@ -25,7 +25,7 @@ const sections: { title: string; body: string[] }[] = [
     title: "Ownership",
     body: [
       `The design, code, copy, and case study presentation on this site belong to ${studio.name} unless stated otherwise. The underlying client work shown in each case study - the brands, products, and deliverables - belongs to the respective clients; we show it to describe work we did for them, not to claim it as our own product.`,
-      "Client names and logos shown on this site (including the \"designed for\" strip and individual case studies) represent studio or founder work completed for those brands. If you are a brand shown here and have a concern about how your name or mark is displayed, contact us and we'll address it promptly.",
+      "Client names and logos shown on this site (including the \"designed for\" strip and individual case studies) represent studio work, or work completed in earlier roles, for those brands. If you are a brand shown here and have a concern about how your name or mark is displayed, contact us and we'll address it promptly.",
     ],
   },
   {

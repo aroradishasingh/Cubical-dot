@@ -1,6 +1,5 @@
 import { BrandButton } from "@/components/brand-button";
 import { DesignedFor } from "@/components/designed-for";
-import { Founders } from "@/components/founders";
 import { PageHero } from "@/components/page-hero";
 import { principles } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
@@ -51,14 +50,9 @@ export default function AboutPage() {
             <p>
               We are hired by founders, brand directors, and marketing leads whose price already says premium, and whose website still says otherwise. Often they are selling into a second country. Often the current site was assembled quickly and then asked to do a job it was never designed for.
             </p>
-            <p className="text-ink">
-              Founder-led design, with specialist collaborators engaged when a project requires them, each named and introduced before they join. You are not handed to a different team after the proposal.
-            </p>
           </div>
         </div>
       </section>
-
-      <Founders variant="long" eyebrow="The founders" />
 
       <DesignedFor />
 

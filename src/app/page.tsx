@@ -10,8 +10,7 @@ import { StoryLine } from "@/components/story-line";
 // One story; the lime dot draws a line through every section's stop.
 // `Process` (the method) and `JournalTease` (notes) are kept in
 // components/home but no longer shown here: the method is on /services and
-// the notes are on /blog, both visible and indexed there. The founders
-// section lives on /about only.
+// the notes are on /blog, both visible and indexed there.
 export default function HomePage() {
   return (
     <StoryLine>

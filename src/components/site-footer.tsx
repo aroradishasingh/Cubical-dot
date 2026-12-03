@@ -34,7 +34,7 @@ export function SiteFooter() {
         <div className="md:col-span-3">
           <p className="eyebrow text-lime">The approach</p>
           <p className="mt-4 text-lg leading-snug">
-            Founder-led, start to finish. <span className="serif-i">Built to convert.</span>
+            Start to finish. <span className="serif-i">Built to convert.</span>
           </p>
         </div>
       </div>
