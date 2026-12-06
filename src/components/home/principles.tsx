@@ -43,7 +43,7 @@ export function Principles() {
           {principles.map((principle, index) => (
             <li key={principle.title} className="grid gap-4 border-t border-ink/15 py-8 md:grid-cols-12 md:items-center md:py-10">
               <span className="eyebrow text-stone md:col-span-1">0{index + 1}</span>
-              <p className="principle-word text-[clamp(3.6rem,12vw,12rem)] leading-[0.85] font-extrabold tracking-[-0.04em] md:col-span-7">
+              <p data-route-full className="principle-word text-[clamp(3.6rem,12vw,12rem)] leading-[0.85] font-extrabold tracking-[-0.04em] md:col-span-7">
                 {principle.title.replace(".", "")}
                 {index === principles.length - 1 ? <Stop /> : "."}
               </p>

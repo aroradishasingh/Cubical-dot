@@ -324,6 +324,13 @@ html.is-loading body {
 }
 
 /* Story stops: an empty ring that fills when the travelling dot arrives. */
+/* While the dot line plans its route, words that grow heavier on scroll are
+   measured at their final weight, so the line keeps clear of them at their
+   widest. Beats GSAP's inline font-weight for that one synchronous read. */
+.story-measuring [data-route-full] {
+  font-weight: 800 !important;
+}
+
 .story-stop {
   display: inline-block;
   width: 0.2em;

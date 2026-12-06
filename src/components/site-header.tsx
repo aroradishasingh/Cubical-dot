@@ -61,7 +61,7 @@ export function SiteHeader() {
       <div className="shell relative z-[76]">
         <div className="relative flex h-14 items-center justify-between gap-4 rounded-full border border-ink/10 bg-paper/90 pr-3 pl-5 text-ink shadow-[0_12px_40px_-18px_rgba(16,16,18,0.45)] backdrop-blur-xl md:h-16 md:pr-3.5 md:pl-6">
           <Link href="/" data-site-logo aria-label="Cubical Dot, home" className="inline-flex shrink-0">
-            <Logo className="text-[1.3rem] sm:text-[1.45rem]" />
+            <Logo dot="blue" className="text-[1.3rem] sm:text-[1.45rem]" />
           </Link>
           {/* Centred on the bar itself, not on the space left between logo and button. */}
           <nav aria-label="Primary" className="absolute top-1/2 left-1/2 hidden -translate-x-1/2 -translate-y-1/2 items-center gap-1 lg:flex">

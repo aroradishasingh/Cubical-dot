@@ -55,14 +55,19 @@ export function slabPath(
 type MarkProps = {
   className?: string;
   variant?: "mono" | "color";
+  /**
+   * Lime reads on ink and cobalt. On light surfaces (the paper nav bar,
+   * browser tabs) it washes out, so the dot takes the slab's cobalt there.
+   */
+  dot?: "lime" | "blue";
   title?: string;
 };
 
-export function Mark({ className, variant = "mono", title }: MarkProps) {
+export function Mark({ className, variant = "mono", dot: dotTone = "lime", title }: MarkProps) {
   const label = title ?? "Cubical Dot mark";
   const { viewBox, square, corners, dot, blue, lime } = markGeometry;
   const fill = variant === "color" ? blue : "currentColor";
-  const dotFill = variant === "color" ? lime : "currentColor";
+  const dotFill = variant === "color" ? (dotTone === "blue" ? blue : lime) : "currentColor";
 
   return (
     <svg
@@ -81,15 +86,17 @@ export function Mark({ className, variant = "mono", title }: MarkProps) {
 export function Logo({
   className,
   variant = "color",
+  dot = "lime",
   wordmark = true,
 }: {
   className?: string;
   variant?: "mono" | "color";
+  dot?: "lime" | "blue";
   wordmark?: boolean;
 }) {
   return (
     <span className={cn("inline-flex items-end text-[1.65rem] sm:text-[1.85rem]", className)}>
-      <Mark variant={variant} className="h-[1em] w-auto shrink-0" />
+      <Mark variant={variant} dot={dot} className="h-[1em] w-auto shrink-0" />
       {wordmark ? (
         <span className="font-logo ml-[0.42em] translate-y-[0.157em] text-[0.95em] leading-none font-medium tracking-[-0.02em] whitespace-nowrap text-current">
           Cubical Dot

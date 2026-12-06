@@ -79,7 +79,7 @@ export function Loader() {
           <span className="loader-line block">Cubical Dot</span>
         </span>
         <span className="overflow-hidden">
-          <span className="loader-line block">Independent design studio · India</span>
+          <span className="loader-line block">Independent design studio</span>
         </span>
       </div>
       <div className="loader-mark flex flex-1 items-center justify-center">
